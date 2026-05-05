@@ -4,6 +4,7 @@ export const config = {
   port: parseInt(process.env.PORT ?? "3000"),
   horizonUrl: process.env.HORIZON_URL ?? "https://horizon.stellar.org",
   defaultTTL: parseInt(process.env.DEFAULT_TTL ?? "10"),
+  rateLimit: parseInt(process.env.RATE_LIMIT ?? "120"), // requests per minute
   ttlRules: {
     "/ledgers": parseInt(process.env.TTL_LEDGERS ?? "5"),
     "/transactions": parseInt(process.env.TTL_TRANSACTIONS ?? "5"),
